@@ -5,15 +5,18 @@ DefineAsset({
 	colorization: {
 		pompom: {
 			name: 'Pom-pom',
-			default: '#FFFFFF',
+			default: '#FFFFFFFF',
+			minAlpha: 0,
 		},
 		crown: {
 			name: 'Crown',
-			default: '#FF0000',
+			default: '#FF0000FF',
+			minAlpha: 0,
 		},
 		trim: {
 			name: 'Trim',
-			default: '#FFFFFF',
+			default: '#FFFFFFFF',
+			minAlpha: 0,
 		},
 	},
 	roomDeployment: {
