@@ -4,7 +4,7 @@ DefineRoomDeviceAsset({
 	colorization: {
 		fence: {
 			name: 'Fence',
-			default: '#ccccccff',
+			default: '#cccccc',
 		},
 	},
 	staticAttributes: ['Floor'],
