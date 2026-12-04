@@ -14,8 +14,7 @@ DefineAsset({
 		},
 	},
 	modules: {
-		pattern:
-		{
+		pattern: {
 			type: 'typed',
 			name: 'Pattern',
 			variants: [
