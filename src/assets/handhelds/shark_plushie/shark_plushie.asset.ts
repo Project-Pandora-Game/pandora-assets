@@ -130,25 +130,20 @@ DefineAsset({
 			},
 		],
 	},
-	ownership:
-        {
-        	responsibleContributor: 'smallelise <smallelise@proton.me>',
-        	credits:
-                ['smallelise'],
-        	modificationPolicy:
-                'Fixes only, otherwise ask',
-        	reusePolicy:
-                'Free to use',
-        	licensing:
-                [
-                	{
-                		part: 'Shark-Plush',
-                		source: 'Self-Made',
-                		copyrightHolder: 'smallelise',
-                		editedBy: 'smallelise',
-                		license: 'CC BY-SA',
-                	},
-                ],
-        },
+	ownership: {
+		responsibleContributor: 'smallelise <smallelise@proton.me>',
+		credits: ['smallelise'],
+		modificationPolicy: 'Fixes only, otherwise ask',
+		reusePolicy: 'Free to use',
+		licensing: [
+			{
+				part: 'Shark-Plush',
+				source: 'Self-Made',
+				copyrightHolder: 'smallelise',
+				editedBy: 'smallelise',
+				license: 'CC BY-SA',
+			},
+		],
+	},
 });
 
