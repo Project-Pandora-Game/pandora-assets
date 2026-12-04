@@ -50,24 +50,19 @@ DefineAsset({
 		},
 	},
 
-	ownership:
-	{
+	ownership: {
 		responsibleContributor: 'smallelise <smallelise@proton.me>',
-		credits:
-			['smallelise'],
-		modificationPolicy:
-			'Fixes only, otherwise ask',
-		reusePolicy:
-			'Free to use',
-		licensing:
-			[
-				{
-					part: 'Butterfly-Pendant',
-					source: 'Self-Made',
-					copyrightHolder: 'smallelise',
-					editedBy: 'smallelise',
-					license: 'CC BY-SA',
-				},
-			],
+		credits: ['smallelise'],
+		modificationPolicy: 'Fixes only, otherwise ask',
+		reusePolicy: 'Free to use',
+		licensing: [
+			{
+				part: 'Butterfly-Pendant',
+				source: 'Self-Made',
+				copyrightHolder: 'smallelise',
+				editedBy: 'smallelise',
+				license: 'CC BY-SA',
+			},
+		],
 	},
 });
