@@ -1,0 +1,85 @@
+{
+	"layers": [
+		{
+			"x": 0,
+			"y": 0,
+			"width": 1602,
+			"height": 800,
+			"type": "sprite",
+			"clipToRoom": true,
+			"colorizationKey": "fence",
+			"image": "chain_link_fence.png"
+		},
+		{
+			"x": 0,
+			"y": 0,
+			"width": 1602,
+			"height": 17,
+			"type": "autoSprite",
+			"name": "Bar top",
+			"clipToRoom": true,
+			"graphicalLayers": [
+				{
+					"name": "",
+					"colorizationKey": "fence"
+				}
+			],
+			"variables": [
+				{
+					"type": "typedModule",
+					"module": "bars"
+				}
+			],
+			"imageMap": {
+				"both": [
+					"chain_link_fence_bar.png"
+				],
+				"top": [
+					"chain_link_fence_bar.png"
+				],
+				"bottom": [
+					""
+				],
+				"none": [
+					""
+				]
+			}
+		},
+		{
+			"x": 0,
+			"y": 783,
+			"width": 1602,
+			"height": 17,
+			"type": "autoSprite",
+			"name": "Bar bottom",
+			"clipToRoom": true,
+			"graphicalLayers": [
+				{
+					"name": "",
+					"colorizationKey": "fence"
+				}
+			],
+			"variables": [
+				{
+					"type": "typedModule",
+					"module": "bars"
+				}
+			],
+			"imageMap": {
+				"both": [
+					"chain_link_fence_bar.png"
+				],
+				"top": [
+					""
+				],
+				"bottom": [
+					"chain_link_fence_bar.png"
+				],
+				"none": [
+					""
+				]
+			}
+		}
+	],
+	"slots": {}
+}
