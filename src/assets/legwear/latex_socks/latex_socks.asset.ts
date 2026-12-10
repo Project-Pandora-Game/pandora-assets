@@ -28,8 +28,24 @@ DefineAsset({
 			variants: [
 				{
 					id: 'yes',
-					name: 'Yes',
+					name: 'Ankle length',
 					default: true,
+				},
+				{
+					id: 'short',
+					name: 'Short length',
+				},
+				{
+					id: 'knee',
+					name: 'Knee length',
+				},
+				{
+					id: 'overknee',
+					name: 'Over-knee length',
+				},
+				{
+					id: 'thigh',
+					name: 'Thigh length',
 				},
 				{
 					id: 'no',
@@ -43,8 +59,24 @@ DefineAsset({
 			variants: [
 				{
 					id: 'yes',
-					name: 'Yes',
+					name: 'Ankle length',
 					default: true,
+				},
+				{
+					id: 'short',
+					name: 'Short length',
+				},
+				{
+					id: 'knee',
+					name: 'Knee length',
+				},
+				{
+					id: 'overknee',
+					name: 'Over-knee length',
+				},
+				{
+					id: 'thigh',
+					name: 'Thigh length',
 				},
 				{
 					id: 'no',

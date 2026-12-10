@@ -7,6 +7,13 @@
 			"width": 1000,
 			"height": 1500,
 			"type": "autoMesh",
+			"enableCond": [
+				[
+					{
+						"view": "front"
+					}
+				]
+			],
 			"name": "Front",
 			"points": "body",
 			"automeshTemplate": "aboveBody",
@@ -28,27 +35,32 @@
 				{
 					"type": "typedModule",
 					"module": "worn_l"
-				},
-				{
-					"type": "view"
 				}
 			],
 			"imageMap": {
-				"yes:front": [
+				"yes": [
 					"latex_socks_front.png",
 					"latex_socks_front_reflection.png"
 				],
-				"no:front": [
+				"no": [
 					"",
 					""
 				],
-				"yes:back": [
-					"",
-					""
+				"short": [
+					"latex_socks_short_front.png",
+					"latex_socks_short_front_reflection.png"
 				],
-				"no:back": [
-					"",
-					""
+				"knee": [
+					"latex_socks_medium_front.png",
+					"latex_socks_medium_front_refelction.png"
+				],
+				"overknee": [
+					"latex_socks_overknee_front.png",
+					"latex_socks_overknee_front_reflection.png"
+				],
+				"thigh": [
+					"latex_socks_thighhigh_front.png",
+					"latex_socks_thighhigh_front_reflection.png"
 				]
 			}
 		},
@@ -58,6 +70,13 @@
 			"width": 1000,
 			"height": 1500,
 			"type": "autoMesh",
+			"enableCond": [
+				[
+					{
+						"view": "back"
+					}
+				]
+			],
 			"name": "Back",
 			"points": "body",
 			"automeshTemplate": "belowBody",
@@ -79,27 +98,32 @@
 				{
 					"type": "typedModule",
 					"module": "worn_l"
-				},
-				{
-					"type": "view"
 				}
 			],
 			"imageMap": {
-				"yes:front": [
-					"",
-					""
-				],
-				"no:front": [
-					"",
-					""
-				],
-				"yes:back": [
+				"yes": [
 					"latex_socks_back.png",
 					"latex_socks_back_reflection.png"
 				],
-				"no:back": [
+				"no": [
 					"",
 					""
+				],
+				"short": [
+					"latex_socks_short_back.png",
+					"latex_socks_short_back_reflection.png"
+				],
+				"knee": [
+					"latex_socks_medium_back.png",
+					"latex_socks_medium_back_reflection.png"
+				],
+				"overknee": [
+					"latex_socks_overknee_back.png",
+					"latex_socks_overknee_back_reflection.png"
+				],
+				"thigh": [
+					"latex_socks_thighhigh_back.png",
+					"latex_socks_thighhigh_back_reflection.png"
 				]
 			}
 		},
@@ -109,6 +133,16 @@
 			"width": 1000,
 			"height": 1500,
 			"type": "autoMesh",
+			"enableCond": [
+				[
+					{
+						"view": "back"
+					},
+					{
+						"legs": "kneeling"
+					}
+				]
+			],
 			"name": "soles",
 			"points": "body_soles_back",
 			"automeshTemplate": "belowSoles",
@@ -122,66 +156,11 @@
 					"colorizationKey": "reflection"
 				}
 			],
-			"variables": [
-				{
-					"type": "typedModule",
-					"module": "worn_l"
-				},
-				{
-					"type": "legsState"
-				},
-				{
-					"type": "view"
-				}
-			],
+			"variables": [],
 			"imageMap": {
-				"yes:standing:front": [
-					"",
-					""
-				],
-				"yes:standing:back": [
-					"",
-					""
-				],
-				"yes:sitting:front": [
-					"",
-					""
-				],
-				"yes:sitting:back": [
-					"",
-					""
-				],
-				"yes:kneeling:front": [
-					"",
-					""
-				],
-				"yes:kneeling:back": [
+				"": [
 					"latex_socks_back_soles.png",
 					"latex_socks_back_soles_reflection.png"
-				],
-				"no:standing:front": [
-					"",
-					""
-				],
-				"no:standing:back": [
-					"",
-					""
-				],
-				"no:sitting:front": [
-					"",
-					""
-				],
-				"no:sitting:back": [
-					"",
-					""
-				],
-				"no:kneeling:front": [
-					"",
-					""
-				],
-				"no:kneeling:back": [
-					"",
-					""
 				]
 			}
 		}
