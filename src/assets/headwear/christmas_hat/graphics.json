@@ -48,7 +48,7 @@
 				}
 			],
 			"normalMap": {
-				"specularStrength": 0.2,
+				"specularStrength": 0,
 				"roughness": 0
 			},
 			"imageMap": {
@@ -116,7 +116,7 @@
 				}
 			],
 			"normalMap": {
-				"specularStrength": 0.2,
+				"specularStrength": 0,
 				"roughness": 0
 			},
 			"imageMap": {
@@ -584,7 +584,7 @@
 				}
 			],
 			"normalMap": {
-				"specularStrength": 0.2,
+				"specularStrength": 0,
 				"roughness": 0
 			},
 			"imageMap": {
