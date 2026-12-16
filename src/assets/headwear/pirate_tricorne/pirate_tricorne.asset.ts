@@ -25,7 +25,7 @@ DefineAsset({
 		},
 	},
 	roomDeployment: {
-		autoDeployRelativePosition: [0, -1, 0],
+		autoDeployRelativePosition: [-200, -1, 0],
 	},
 	// size:286, y:109, centered
 	preview: 'preview.png',
