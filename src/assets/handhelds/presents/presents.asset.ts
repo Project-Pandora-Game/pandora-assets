@@ -27,6 +27,13 @@ DefineAsset({
 		],
 	},
 	modules: {
+		lock: {
+			type: 'lockSlot',
+			name: 'Seal that guarantees the original wrapping',
+			lockedProperties: {
+				blockModules: ['content'],
+			},
+		},
 		content: {
 			type: 'storage',
 			name: 'The gift',
