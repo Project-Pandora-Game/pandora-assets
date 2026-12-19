@@ -36,8 +36,16 @@ DefineAsset({
 			lockedProperties: {
 				blockAddRemove: true,
 				blockModules: [
-					'variants',
 					'addOns',
+				],
+			},
+		},
+		crotchLock: {
+			type: 'lockSlot',
+			name: 'Crotch Area Lock',
+			lockedProperties: {
+				blockModules: [
+					'variants',
 				],
 			},
 		},
