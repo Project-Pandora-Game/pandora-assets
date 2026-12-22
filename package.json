@@ -2,7 +2,7 @@
 	"name": "pandora-assets",
 	"version": "0.1.0",
 	"private": true,
-	"packageManager": "pnpm@12.27.0+sha512.49a274cf0cd4b3674b4f03c089f686cd7437083d35f4393146f9262c1b3bb7cede18743b849b4d28c48b693952597e8f59da02115c53142b691e38e852088d05",
+	"packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
 	"engines": {
 		"node": ">=24.x"
 	},
@@ -38,7 +38,7 @@
 		"json-diff": "1.0.6",
 		"lodash-es": "4.18.1",
 		"pandora-common": "github:Project-Pandora-Game/pandora#master&path:pandora-common",
-		"rimraf": "6.1.4",
+		"rimraf": "6.1.5",
 		"sharp": "0.35.6",
 		"simple-git": "4.3.0",
 		"zod": "4.6.7"
@@ -58,6 +58,6 @@
 		"tsc-watch": "7.2.1",
 		"tslib": "2.9.1",
 		"typescript": "6.0.3",
-		"typescript-eslint": "8.74.0"
+		"typescript-eslint": "8.76.0"
 	}
 }

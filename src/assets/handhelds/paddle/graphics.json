@@ -13,6 +13,9 @@
 						"module": "handUsage",
 						"operator": "=",
 						"value": "held_l"
+					},
+					{
+						"view": "front"
 					}
 				]
 			],
@@ -29,35 +32,20 @@
 				{
 					"type": "armRotation",
 					"side": "left"
-				},
-				{
-					"type": "view"
 				}
 			],
 			"imageMap": {
-				"backward:front": [
+				"backward": [
 					""
 				],
-				"backward:back": [
-					""
-				],
-				"up:front": [
+				"up": [
 					"paddle_handle_overlay.png"
 				],
-				"up:back": [
+				"forward": [
 					""
 				],
-				"forward:front": [
-					""
-				],
-				"forward:back": [
-					""
-				],
-				"down:front": [
-					"paddle_handle_overlay_down.png"
-				],
-				"down:back": [
-					""
+				"down": [
+					"paddle_handle_overlay_back_down.png"
 				]
 			}
 		},
@@ -73,6 +61,9 @@
 						"module": "handUsage",
 						"operator": "=",
 						"value": "held_l"
+					},
+					{
+						"view": "back"
 					}
 				]
 			],
@@ -89,35 +80,20 @@
 				{
 					"type": "armRotation",
 					"side": "left"
-				},
-				{
-					"type": "view"
 				}
 			],
 			"imageMap": {
-				"backward:front": [
+				"backward": [
 					""
 				],
-				"backward:back": [
-					""
-				],
-				"up:front": [
-					""
-				],
-				"up:back": [
+				"up": [
 					"paddle_handle_overlay_back.png"
 				],
-				"forward:front": [
+				"forward": [
 					""
 				],
-				"forward:back": [
-					""
-				],
-				"down:front": [
-					""
-				],
-				"down:back": [
-					"paddle_handle_overlay_back_down.png"
+				"down": [
+					"paddle_handle_overlay_down.png"
 				]
 			}
 		},
@@ -133,6 +109,9 @@
 						"module": "handUsage",
 						"operator": "=",
 						"value": "held_l"
+					},
+					{
+						"view": "back"
 					}
 				]
 			],
@@ -149,34 +128,19 @@
 				{
 					"type": "armRotation",
 					"side": "left"
-				},
-				{
-					"type": "view"
 				}
 			],
 			"imageMap": {
-				"backward:front": [
+				"backward": [
 					""
 				],
-				"backward:back": [
-					""
-				],
-				"up:front": [
-					""
-				],
-				"up:back": [
+				"up": [
 					"paddle_handle.png"
 				],
-				"forward:front": [
+				"forward": [
 					""
 				],
-				"forward:back": [
-					""
-				],
-				"down:front": [
-					""
-				],
-				"down:back": [
+				"down": [
 					"paddle_handle_down.png"
 				]
 			}
@@ -193,6 +157,9 @@
 						"module": "handUsage",
 						"operator": "=",
 						"value": "held_l"
+					},
+					{
+						"view": "front"
 					}
 				]
 			],
@@ -209,35 +176,20 @@
 				{
 					"type": "armRotation",
 					"side": "left"
-				},
-				{
-					"type": "view"
 				}
 			],
 			"imageMap": {
-				"backward:front": [
+				"backward": [
 					""
 				],
-				"backward:back": [
-					""
-				],
-				"up:front": [
+				"up": [
 					"paddle_handle.png"
 				],
-				"up:back": [
+				"forward": [
 					""
 				],
-				"forward:front": [
-					""
-				],
-				"forward:back": [
-					""
-				],
-				"down:front": [
+				"down": [
 					"paddle_handle_down.png"
-				],
-				"down:back": [
-					""
 				]
 			}
 		}
