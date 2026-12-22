@@ -104,6 +104,7 @@ DefineAsset({
 								'Hair',
 								'Wig',
 								'Ears',
+								'Ear_item',
 							],
 							covers: [
 								'Ear_item',
@@ -129,6 +130,7 @@ DefineAsset({
 								'Hair',
 								'Wig',
 								'Ears',
+								'Ear_item',
 							],
 							covers: [
 								'Ear_item',
