@@ -29,7 +29,10 @@ DefineAsset({
 			'Ear_item',
 			'Ear_cover',
 		],
-		hides: ['Ears'],
+		hides: [
+			'Ears',
+			'Ear_item',
+		],
 	},
 	modules: {
 		noise: {

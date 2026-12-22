@@ -35,6 +35,7 @@ DefineAsset({
 			'Hair',
 			'Wig',
 			'Ears',
+			'Ear_item',
 			'Fantasy_ears',
 		],
 		covers: [
