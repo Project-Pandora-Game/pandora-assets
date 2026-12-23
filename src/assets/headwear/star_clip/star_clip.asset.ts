@@ -8,6 +8,9 @@ DefineAsset({
 			default: '#f7e649',
 		},
 	},
+	roomDeployment: {
+		autoDeployRelativePosition: [-100, -1, 0],
+	},
 	// size:190, y:192, centered
 	preview: 'preview.png',
 	attributes: {
@@ -16,6 +19,23 @@ DefineAsset({
 			'Accessory',
 			'Headgear',
 		],
+	},
+	modules: {
+		position: {
+			type: 'typed',
+			name: 'Position',
+			variants: [
+				{
+					id: 'right',
+					name: 'Right',
+					default: true,
+				},
+				{
+					id: 'left',
+					name: 'Left',
+				},
+			],
+		},
 	},
 	ownership: {
 		responsibleContributor: 'ClaudiaMia <99583892+ClaudiaMia@users.noreply.github.com>',

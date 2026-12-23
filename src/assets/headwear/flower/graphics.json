@@ -6,15 +6,51 @@
 			"y": 0,
 			"width": 1000,
 			"height": 1500,
-			"type": "mesh",
-			"name": "flower",
-			"priority": "ABOVE_FRONT_HAIR",
+			"type": "autoMesh",
+			"name": "Flower",
 			"points": "static",
-			"mirror": 0,
-			"colorizationKey": "flower",
-			"image": {
-				"image": "flower.png",
-				"overrides": []
+			"automeshTemplate": "aboveFrontHair",
+			"graphicalLayers": [
+				{
+					"name": "Flower",
+					"colorizationKey": "flower"
+				}
+			],
+			"variables": [
+				{
+					"type": "typedModule",
+					"module": "position"
+				}
+			],
+			"imageMap": {
+				"right": [
+					"flower.png"
+				],
+				"left": [
+					"flower-left.png"
+				]
+			}
+		}
+	],
+	"roomLayers": [
+		{
+			"x": -500,
+			"y": -1285,
+			"width": 1000,
+			"height": 1500,
+			"type": "autoSprite",
+			"name": "Floor",
+			"graphicalLayers": [
+				{
+					"name": "Flower",
+					"colorizationKey": "flower"
+				}
+			],
+			"variables": [],
+			"imageMap": {
+				"": [
+					"floor.png"
+				]
 			}
 		}
 	]
