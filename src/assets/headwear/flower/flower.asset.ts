@@ -26,7 +26,7 @@ DefineAsset({
 			name: 'Position',
 			variants: [
 				{
-					id: 'Right',
+					id: 'right',
 					name: 'Right',
 					default: true,
 				},
