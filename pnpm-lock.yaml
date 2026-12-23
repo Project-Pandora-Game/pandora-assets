@@ -202,7 +202,7 @@ importers:
         version: 4.18.1
       pandora-common:
         specifier: github:Project-Pandora-Game/pandora#master&path:pandora-common
-        version: https://codeload.github.com/Project-Pandora-Game/pandora/tar.gz/b079c5df28223d15f31334c45c8a82595ab05552#path:pandora-common(zod@4.6.7)
+        version: https://codeload.github.com/Project-Pandora-Game/pandora/tar.gz/c2106a5b4992984e1815fe469a9aab472cafcac2#path:pandora-common(zod@4.6.7)
       rimraf:
         specifier: 6.1.5
         version: 6.1.5
@@ -1900,9 +1900,6 @@ packages:
     resolution: {integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==}
     engines: {node: '>= 4'}
 
-  immer@11.2.13:
-    resolution: {integrity: sha512-APCAndbWjj/fqxe7EXYq1TesdC30XCMPifhd0lyGVELvwLu6d5URaTzdvm6TX78NmuuuMa0/Nxv/D7BcXx5NnQ==}
-
   immer@11.2.14:
     resolution: {integrity: sha512-Xujh/D+NWN1mM/eJb30ASOOTrI74DA6BV+SdkvfeIvHt8Pk70h0lP5l4LRIvBcEujxbw7LbVTFvcxgGg6pgvKA==}
 
@@ -2455,8 +2452,8 @@ packages:
   package-json-from-dist@1.0.1:
     resolution: {integrity: sha512-UEZIS3/by4OC8vL3P2dTXRETpebLI2NiI5vIrjaD/5UtrkFX/tNbwjTSRAGC/+7CAo2pIcBaRgWmcBBHcsaCIw==}
 
-  pandora-common@https://codeload.github.com/Project-Pandora-Game/pandora/tar.gz/b079c5df28223d15f31334c45c8a82595ab05552#path:pandora-common:
-    resolution: {gitHosted: true, integrity: sha512-7m1TMtal6/dB6vTTWYRlJ4Sz5iCSC1EfJTJAykT02QcDaPBlqvoi6J1JKBSUqnU5q53+WI/vpVGnOnxs/5ZApA==, path: pandora-common, tarball: https://codeload.github.com/Project-Pandora-Game/pandora/tar.gz/b079c5df28223d15f31334c45c8a82595ab05552}
+  pandora-common@https://codeload.github.com/Project-Pandora-Game/pandora/tar.gz/c2106a5b4992984e1815fe469a9aab472cafcac2#path:pandora-common:
+    resolution: {gitHosted: true, integrity: sha512-rWfBXxjgSA19QdXW4LLbsXexFCTqGxPE+SWOHIeUlHqhQW4xKru4TMs4plPXd1BTwPaOaub+vf8h5lr3eEDbPg==, path: pandora-common, tarball: https://codeload.github.com/Project-Pandora-Game/pandora/tar.gz/c2106a5b4992984e1815fe469a9aab472cafcac2}
     version: 0.1.0
     engines: {node: '>=24.x'}
     peerDependencies:
@@ -4859,8 +4856,6 @@ snapshots:
 
   ignore@7.0.18: {}
 
-  immer@11.2.13: {}
-
   immer@11.2.14: {}
 
   import-fresh@3.3.1:
@@ -5590,13 +5585,13 @@ snapshots:
 
   package-json-from-dist@1.0.1: {}
 
-  pandora-common@https://codeload.github.com/Project-Pandora-Game/pandora/tar.gz/b079c5df28223d15f31334c45c8a82595ab05552#path:pandora-common(zod@4.6.7):
+  pandora-common@https://codeload.github.com/Project-Pandora-Game/pandora/tar.gz/c2106a5b4992984e1815fe469a9aab472cafcac2#path:pandora-common(zod@4.6.7):
     dependencies:
       '@types/async-lock': 1.4.2
       '@types/lodash-es': 4.17.12
       async-lock: 1.5.0
       delaunator: 5.1.0
-      immer: 11.2.13
+      immer: 11.2.14
       lodash-es: 4.18.1
       nanoid: 6.0.2
       zod: 4.6.7

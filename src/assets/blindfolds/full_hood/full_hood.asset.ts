@@ -35,11 +35,12 @@ DefineAsset({
 			'Hair',
 			'Wig',
 			'Ears',
-			'Ear_item',
+			'Ear_accessory',
 			'Fantasy_ears',
 		],
 		covers: [
 			'Ear_item',
+			'Ear_accessory',
 		],
 	},
 	modules: {
@@ -119,6 +120,7 @@ DefineAsset({
 							],
 							covers: [
 								'Mouth_item',
+								'Restraint_mouth',
 							],
 						},
 					},
@@ -152,6 +154,7 @@ DefineAsset({
 							],
 							covers: [
 								'Mouth_item',
+								'Restraint_mouth',
 							],
 						},
 					},
