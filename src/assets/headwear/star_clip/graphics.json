@@ -6,15 +6,51 @@
 			"y": 0,
 			"width": 1000,
 			"height": 1500,
-			"type": "mesh",
-			"name": "star",
-			"priority": "ABOVE_FRONT_HAIR",
+			"type": "autoMesh",
+			"name": "Star",
 			"points": "static",
-			"mirror": 0,
-			"colorizationKey": "star",
-			"image": {
-				"image": "star.png",
-				"overrides": []
+			"automeshTemplate": "aboveFrontHair",
+			"graphicalLayers": [
+				{
+					"name": "Star",
+					"colorizationKey": "star"
+				}
+			],
+			"variables": [
+				{
+					"type": "typedModule",
+					"module": "position"
+				}
+			],
+			"imageMap": {
+				"Right": [
+					"star.png"
+				],
+				"left": [
+					"star-left.png"
+				]
+			}
+		}
+	],
+	"roomLayers": [
+		{
+			"x": -500,
+			"y": -1285,
+			"width": 1000,
+			"height": 1500,
+			"type": "autoSprite",
+			"name": "Floor",
+			"graphicalLayers": [
+				{
+					"name": "Star",
+					"colorizationKey": "star"
+				}
+			],
+			"variables": [],
+			"imageMap": {
+				"": [
+					"floor.png"
+				]
 			}
 		}
 	]
