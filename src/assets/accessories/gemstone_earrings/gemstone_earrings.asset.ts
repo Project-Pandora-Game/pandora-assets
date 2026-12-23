@@ -16,6 +16,7 @@ DefineAsset({
 	attributes: {
 		provides: [
 			'Ear_item',
+			'Ear_accessory',
 			'Accessory',
 			'Restraint',
 

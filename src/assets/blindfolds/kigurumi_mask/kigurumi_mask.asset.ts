@@ -104,10 +104,11 @@ DefineAsset({
 								'Hair',
 								'Wig',
 								'Ears',
-								'Ear_item',
+								'Ear_accessory',
 							],
 							covers: [
 								'Ear_item',
+								'Ear_accessory',
 							],
 						},
 						stateFlags: {
@@ -130,10 +131,11 @@ DefineAsset({
 								'Hair',
 								'Wig',
 								'Ears',
-								'Ear_item',
+								'Ear_accessory',
 							],
 							covers: [
 								'Ear_item',
+								'Ear_accessory',
 							],
 						},
 						stateFlags: {

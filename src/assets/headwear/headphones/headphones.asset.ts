@@ -31,7 +31,7 @@ DefineAsset({
 		],
 		hides: [
 			'Ears',
-			'Ear_item',
+			'Ear_accessory',
 		],
 	},
 	modules: {

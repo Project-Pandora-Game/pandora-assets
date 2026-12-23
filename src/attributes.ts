@@ -485,6 +485,10 @@ const ATTRIBUTES_DEFINITION_BASE = DefineAttributes({
 		name: 'An item covering the ears',
 		description: 'An item that is covering the ears',
 	},
+	Ear_accessory: {
+		name: 'An item decorating the ear(s)',
+		description: 'An item that is decorating the ears, such as jewelry',
+	},
 
 	//#region Mouth items
 	Mouth_item: {

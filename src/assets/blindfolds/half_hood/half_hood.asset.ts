@@ -27,11 +27,12 @@ DefineAsset({
 			'Hair',
 			'Wig',
 			'Ears',
-			'Ear_item',
+			'Ear_accessory',
 			'Fantasy_ears',
 		],
 		covers: [
 			'Ear_item',
+			'Ear_accessory',
 		],
 	},
 	modules: {
