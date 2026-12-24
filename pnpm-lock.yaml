@@ -192,8 +192,8 @@ importers:
         specifier: 7.0.18
         version: 7.0.18
       immer:
-        specifier: 11.2.14
-        version: 11.2.14
+        specifier: 11.2.15
+        version: 11.2.15
       json-diff:
         specifier: 1.0.6
         version: 1.0.6
@@ -1902,6 +1902,9 @@ packages:
 
   immer@11.2.14:
     resolution: {integrity: sha512-Xujh/D+NWN1mM/eJb30ASOOTrI74DA6BV+SdkvfeIvHt8Pk70h0lP5l4LRIvBcEujxbw7LbVTFvcxgGg6pgvKA==}
+
+  immer@11.2.15:
+    resolution: {integrity: sha512-KbRz5Jw/RH4d3OYZrRLqoSLS6E7/8HP2MN31oxO9ZnLaWgEEHIyR7cByB+JbfTCrir4m3CYsP079x5FVYMN7ug==}
 
   import-fresh@3.3.1:
     resolution: {integrity: sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==}
@@ -4857,6 +4860,8 @@ snapshots:
   ignore@7.0.18: {}
 
   immer@11.2.14: {}
+
+  immer@11.2.15: {}
 
   import-fresh@3.3.1:
     dependencies:
